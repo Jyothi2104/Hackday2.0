@@ -1,0 +1,4 @@
+visit_time,user_name,remote_ip,computer,action,url_or_summary
+12/18/2026 09:24:50 PM,admin,10.0.4.18,SRV-DB01,DOWNLOAD,Downloaded internal export backup_2026_12.tar.gz via web console
+12/18/2026 09:26:15 PM,admin,10.0.4.18,SRV-DB01,UPLOAD,Uploaded backup_2026_12.tar.gz to external cloud endpoint 198.51.100.44
+N/A,j.miller,192.168.10.24,WS-04,BOOKMARK,Missing timestamp test row — should appear in Unparsed Quarantine

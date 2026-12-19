@@ -1,0 +1,8 @@
+timestamp,username,source_ip,hostname,event_type,description
+2026-12-18 21:14:05,j.miller,192.168.10.24,WS-04,LOGIN_SUCCESS,User logged in via SSH from workstation WS-04
+2026-12-18 21:17:42,j.miller,192.168.10.24,SRV-AUDIT01,PRIVILEGE_ESCALATION,Executed sudo command to access /var/log/audit
+2026-12-18 21:19:10,admin,10.0.4.18,SRV-DB01,LOGIN_FAILED,Invalid password attempt (1 of 3) on SRV-DB01
+2026-12-18 21:19:23,admin,10.0.4.18,SRV-DB01,LOGIN_FAILED,Invalid password attempt (2 of 3) on SRV-DB01
+2026-12-18 21:20:05,admin,10.0.4.18,SRV-DB01,LOGIN_FAILED,Invalid password attempt (3 of 3) on SRV-DB01
+2026-12-18 21:21:00,admin,10.0.4.18,SRV-DB01,LOGIN_SUCCESS,Accepted password for admin account on SRV-DB01
+2026-12-18 21:24:15,admin,10.0.4.18,SRV-DB01,FILE_DOWNLOAD,Created and downloaded archive backup_2026_12.tar.gz

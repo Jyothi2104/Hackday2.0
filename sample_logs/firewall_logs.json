@@ -1,0 +1,48 @@
+{
+  "events": [
+    {
+      "event_time": "2026-12-18T21:15:30Z",
+      "action": "ALLOW",
+      "network": {
+        "src_ip": "192.168.10.24",
+        "dst_ip": "10.0.0.5",
+        "dst_port": 22
+      },
+      "host": "FW-EDGE01",
+      "message": "Outbound SSH session established from WS-04 to internal server SRV-AUDIT01"
+    },
+    {
+      "event_time": "1797628998",
+      "action": "BLOCK",
+      "network": {
+        "src_ip": "10.0.4.18",
+        "dst_ip": "185.220.101.4",
+        "dst_port": 443
+      },
+      "host": "FW-EDGE01",
+      "message": "Blocked outbound connection to flagged external IP 185.220.101.4 from SRV-DB01"
+    },
+    {
+      "event_time": "18/12/2026 21:25:12",
+      "action": "ALLOW",
+      "network": {
+        "src_ip": "10.0.4.18",
+        "dst_ip": "172.16.0.9",
+        "dst_port": 445
+      },
+      "host": "FW-EDGE01",
+      "message": "SMB file transfer completed (48.2 MB) containing backup_2026_12.tar.gz"
+    },
+    {
+      "event_time": "1797629200",
+      "action": "ALERT_EXFIL",
+      "network": {
+        "src_ip": "10.0.4.18",
+        "dst_ip": "198.51.100.44",
+        "dst_port": 8443
+      },
+      "host": "FW-EDGE01",
+      "message": "High-volume outbound HTTPS upload detected (49.1 MB) to unknown host 198.51.100.44"
+    }
+  ]
+}

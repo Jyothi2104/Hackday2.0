@@ -1,0 +1,2 @@
+Case 2026-041 Investigator Scratchpad
+This is intentionally a plain .txt file to test ChronoTrace's unsupported file validation error message.

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temp / local logs
+*.log
+.empty_in
+.st_out.log
+.st_err.log
+
+# Streamlit local secrets (never commit keys)
+.streamlit/secrets.toml
